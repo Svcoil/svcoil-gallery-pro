@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Encadernadora Premium">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="108" height="108" rx="22" fill="#0a0a0a" stroke="url(#g)" stroke-width="6" />
+  <path d="M30 32h42c10 0 18 8 18 18v28c0 6-4 10-10 10H30z" fill="url(#g)" opacity="0.92" />
+  <path d="M39 43h31c6 0 11 5 11 11v26H39z" fill="#171717" />
+  <circle cx="33" cy="60" r="7" fill="#fbbf24" />
+</svg>
